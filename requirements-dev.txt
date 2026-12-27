@@ -1,0 +1,15 @@
+# Development dependencies
+black>=26.5.1,<27
+ruff>=0.16.8,<1
+mypy>=2.3.0,<3
+pytest-cov>=6.0.0,<8
+pre-commit>=4.6.1,<5
+codespell>=2.4.3,<3
+commitizen>=4.16.4,<5
+detect-secrets>=1.5.0,<2
+pip-audit>=2.10.1,<3
+botocore>=1.43.98,<2
+
+# Type stubs and test doubles
+types-requests>=2.32.0,<3
+fakeredis[lua]>=2.37.1,<3

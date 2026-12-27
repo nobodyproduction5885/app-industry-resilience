@@ -1,0 +1,28 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Nobodyworld",
+    "copyright": "Copyright Nobodyworld",
+    "category": "Business",
+    "shortDescription": "Private local industry resilience analysis workstation",
+    "longDescription": "Industry Resilience is a private Windows-first local workstation for industry cost structure, resilience, scenario, and momentum analysis.",
+    "licenseFile": "../LICENSE",
+    "resources": {
+      "resources/backend/": "backend/"
+    },
+    "icon": ["icons/icon.ico"],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "bundleVCRuntime": true,
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "startMenuFolder": "Industry Resilience",
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}
