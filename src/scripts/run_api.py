@@ -30,7 +30,7 @@ def _env_flag(name: str, default: bool = False) -> bool:
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--host", default=os.getenv("API_HOST", "0.0.0.0"))
+    parser.add_argument("--host", default=os.getenv("API_HOST", "127.0.0.1"))
     parser.add_argument("--port", type=int, default=int(os.getenv("API_PORT", "9000")))
     parser.add_argument("--reload", action="store_true", default=_env_flag("API_RELOAD"))
     parser.add_argument("--workers", type=int, default=int(os.getenv("API_WORKERS", "1")))

@@ -1,24 +1,37 @@
 # Industry Resilience
 
-Explore how US industries operate and depend on one another.
+**Application** · Source under review
 
-## Source overview
+Explore dependencies across US industries using selected public datasets.
 
-The workspace includes `src/`, `src-tauri/`, `frontend/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `pyproject.toml`, `requirements.txt`, `src-tauri/Cargo.toml` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`src/application/public_data_pipeline.py`](src/application/public_data_pipeline.py).
 
-## Local data
+Check which loader handles an intended dataset before fetching it. Record the publishing authority, vintage and transformations. Local API access defaults to loopback.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+Dataset listings include entries without an implemented loader. Check the selected source and date before interpreting results. Keep the API on loopback for local use.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Check Rust with cargo check --locked --manifest-path src-tauri/Cargo.toml after preparing any desktop resources. This does not produce an installer.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](frontend/package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+cd frontend
+npm ci --ignore-scripts
+npm run build
+```
+
+From the root, inspect `python src/scripts/run_api.py --help` after installing Python dependencies. The container listens internally on its container network. Publish ports only to loopback for local testing.
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-Apache-2.0. See the root license file for the applicable terms. Third-party material retains its own terms.
+[Apache-2.0](LICENSE) applies to the original project material. Third-party components retain their own terms.
