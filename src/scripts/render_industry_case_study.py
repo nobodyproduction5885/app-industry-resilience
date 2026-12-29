@@ -16,7 +16,7 @@ END = "<!-- END GENERATED SCENARIO RESULTS -->"
 
 def render_results() -> str:
     """Calculate tables, retaining enough precision to detect documentation drift."""
-    frame = pd.read_csv(ROOT / "data/sample_industries.csv")
+    frame = pd.read_csv(ROOT / "data/sample_industries.csv", dtype={"industry_code": str})
     result = ScenarioPlanner().plan(
         frame,
         [
