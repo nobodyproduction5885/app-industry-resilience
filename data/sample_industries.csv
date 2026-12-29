@@ -1,0 +1,9 @@
+industry_code,industry_name,year,gross_output,materials_cost,intermediate_inputs,value_added
+311,Food Manufacturing,2021,904100,552700,552700,351400
+321,Wood Product Manufacturing,2021,180000,99000,99000,81000
+322,Paper Manufacturing,2021,240000,144000,144000,96000
+325,Chemical Manufacturing,2021,510000,306000,306000,204000
+331,Primary Metal Manufacturing,2021,360000,252000,252000,108000
+333,Machinery Manufacturing,2021,420000,189000,189000,231000
+336,Transportation Equipment Manufacturing,2021,650000,422500,422500,227500
+541,Professional Services,2021,300000,60000,60000,240000
